@@ -42,6 +42,7 @@
     {
       "id": "senda",
       "name": "Senda",
+      "package": "net.danlab.senda",
       "device": "phone",
       "icon": "icons/senda.png",
       "qr": "qr/senda.png",
@@ -50,7 +51,8 @@
         "en": "Your walks, bike rides and multi-stage trips on the map, with a 3D video to share.",
         "ca": "Les teves caminades, rutes en bici i viatges per etapes sobre el mapa, amb vídeo en 3D per compartir."
       },
-      "url": "https://github.com/monster3dani/senda/releases/latest"
+      "url": "https://github.com/monster3dani/senda/releases/latest",
+      "apk": "https://github.com/monster3dani/senda/releases/latest/download/Senda.apk"
     },
     {
       "id": "avzonazul",
